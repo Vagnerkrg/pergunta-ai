@@ -40,6 +40,18 @@ A resposta vem acompanhada das **fontes utilizadas**, para conferir de onde cada
 <img src="https://pergunta-ai.pages.dev/assets/icone-app-celular-1024.png" alt="Ícone do aplicativo Pergunta aí" width="150">
 </div>
 
+## A logo e o conceito
+
+<div align="center">
+<img src="https://pergunta-ai.pages.dev/assets/logo-completa-transparente.png" alt="Logo oficial do Pergunta aí" width="420">
+</div>
+
+A logo nasceu da ideia mais simples do produto: **perguntar direto para os seus dados**. O símbolo é um **ponto de interrogação** em gradiente azul/ciano — a pergunta que a pessoa faz para a planilha, sem precisar traduzir a dúvida para fórmula, filtro ou relatório.
+
+O azul e o ciano remetem a tecnologia, confiança e dados bem cuidados. O nome mistura o direto **“Pergunta”**, em branco, com o **“aí”** em ciano: um jeito brasileiro, próximo e conversacional de chamar a ferramenta, como quem diz “pergunta aí que ela responde”.
+
+É esse o conceito por trás da marca e do slogan **“inteligência dos seus dados nas suas mãos”**: importar a planilha, perguntar em português e receber uma resposta clara, com fontes para conferir.
+
 ## Como funciona
 
 ```mermaid
