@@ -6,7 +6,7 @@
 
 ### Inteligência dos seus dados nas suas mãos
 
-**Importe suas planilhas. Pergunte em português. Receba respostas com fontes.**
+**Importe suas planilhas. Pergunte em português. Receba respostas com fontes.** Foco atual: planilhas CSV/XLSX no PC, com celular pareado e demonstração de 15 dias. Nuvem e sincronização são adicionais em preparação, sempre com consentimento.
 
 [![Demonstração](https://img.shields.io/badge/demonstra%C3%A7%C3%A3o-15%20dias-22d3ee?style=for-the-badge)](https://pergunta-ai.pages.dev)
 [![Planos](https://img.shields.io/badge/planos-a%20partir%20de%20R%24%2049%2C90%2Fm%C3%AAs-2563eb?style=for-the-badge)](https://pergunta-ai.pages.dev)
