@@ -13,6 +13,13 @@
 [![Português](https://img.shields.io/badge/idioma-portugu%C3%AAs-16a34a?style=for-the-badge)](#como-funciona)
 [![Produto proprietário](https://img.shields.io/badge/produto-propriet%C3%A1rio-7c3aed?style=for-the-badge)](#direitos-autorais-e-uso)
 
+[![Respostas com fontes](https://img.shields.io/badge/respostas-com%20fontes-f59e0b?style=for-the-badge)](#como-funciona)
+[![PC e celular](https://img.shields.io/badge/PC%20e%20celular-acompanhamento-0ea5e9?style=for-the-badge)](#como-funciona)
+[![CSV e XLSX](https://img.shields.io/badge/planilhas-CSV%20%7C%20XLSX-059669?style=for-the-badge)](#como-funciona)
+[![Sem fidelidade](https://img.shields.io/badge/cancelamento-sem%20fidelidade-db2777?style=for-the-badge)](#planos-p%C3%BAblicos)
+[![Direitos reservados](https://img.shields.io/badge/direitos-reservados-111827?style=for-the-badge)](#direitos-autorais-e-uso)
+[![Em teste](https://img.shields.io/badge/status-em%20teste%20e%20prepara%C3%A7%C3%A3o%20comercial-eab308?style=for-the-badge)](#demonstra%C3%A7%C3%A3o)
+
 [**Conhecer o Pergunta aí**](https://pergunta-ai.pages.dev) · [Guia do usuário](docs/guia-do-usuario.md) · [Exemplo de planilha](examples/vendas-exemplo.csv)
 
 </div>
