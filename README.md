@@ -6,7 +6,7 @@
 
 ### Inteligência dos seus dados nas suas mãos
 
-**Importe suas planilhas. Pergunte em português. Receba respostas com fontes.** Foco atual: planilhas CSV/XLSX no PC, com celular pareado e demonstração de 15 dias. Nuvem e sincronização são adicionais em preparação, sempre com consentimento.
+**Importe suas planilhas. Pergunte em português. Receba respostas com fontes.** Produto em fase de teste (beta): o beta não será cobrado e a cobrança ainda não está ativa. Os valores exibidos são referência futura. Para receber o beta, inscreva-se deixando seu e-mail no site do produto. Foco atual: planilhas CSV/XLSX no PC, com celular pareado. Nuvem e sincronização são adicionais em preparação, sempre com consentimento.
 
 [![Demonstração](https://img.shields.io/badge/demonstra%C3%A7%C3%A3o-15%20dias-22d3ee?style=for-the-badge)](https://pergunta-ai.pages.dev)
 [![Planos](https://img.shields.io/badge/planos-a%20partir%20de%20R%24%2049%2C90%2Fm%C3%AAs-2563eb?style=for-the-badge)](https://pergunta-ai.pages.dev)
@@ -89,7 +89,7 @@ A demonstração foi desenhada para você sentir o produto antes de assinar:
 - **1 acesso** e **1 celular pareado**;
 - respostas com fontes e tela de uso restante.
 
-> O produto está em fase de teste e preparação comercial. Cobrança e distribuição pública só serão liberadas após teste, aprovação e ativação oficial no site.
+> Produto em fase de teste (beta): o beta não será cobrado, a cobrança ainda não está ativa e os valores abaixo são referência futura. O beta será distribuído para quem se inscrever deixando o e-mail no site do produto. Cobrança e distribuição pública só serão liberadas após teste, aprovação e ativação oficial no site.
 
 ## Planos públicos
 
