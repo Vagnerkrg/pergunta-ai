@@ -22,6 +22,14 @@
 
 [**Conhecer o Pergunta aí**](https://pergunta-ai.pages.dev) · [Guia do usuário](docs/guia-do-usuario.md) · [Exemplo de planilha](examples/vendas-exemplo.csv)
 
+## Andamento atual — 23/12/2026
+
+- **3.212 testes automatizados passando, 1 pulado e 0 falhas** na suíte local completa mais recente.
+- Cadastro/login, beta Premium Plus e recuperação de senha por e-mail comprovados em teste real.
+- Pipeline de planilhas, layout inicial aprovado, painel administrativo Fase 1 com MFA fail-closed e melhorias de operação/cloud mínima entregues.
+- Refinamento da tela inicial e geração/exibição real do QR de pareamento seguem em andamento.
+- Produto em fase de teste: demonstração de 15 dias em preparação, beta sem cobrança e cobrança ainda não ativada.
+
 </div>
 
 ---
