@@ -22,12 +22,12 @@
 
 [**Conhecer o Pergunta aí**](https://pergunta-ai.pages.dev) · [Guia do usuário](docs/guia-do-usuario.md) · [Exemplo de planilha](examples/vendas-exemplo.csv)
 
-## Andamento atual — 23/12/2026
+## Andamento atual — 25/12/2026
 
-- **3.212 testes automatizados passando, 1 pulado e 0 falhas** na suíte local completa mais recente.
+- **3.382 testes automatizados passando, 0 pulados e 0 falhas** na suíte local completa da main validada em 24/12/2026.
 - Cadastro/login, beta Premium Plus e recuperação de senha por e-mail comprovados em teste real.
-- Pipeline de planilhas, layout inicial aprovado, painel administrativo Fase 1 com MFA fail-closed e melhorias de operação/cloud mínima entregues.
-- Refinamento da tela inicial e geração/exibição real do QR de pareamento seguem em andamento.
+- Upload de planilha, pergunta em português, gráfico, resposta com fontes, loja, QR e Nova pesquisa já passaram em teste do dono.
+- Qualidade das respostas, espaçamento dos cards da loja e aplicativo celular via QR somente para baixar/instalar seguem em revisão, ainda fora de produção; depois de instalar, o login é feito novamente no aparelho.
 - Produto em fase de teste: demonstração de 15 dias em preparação, beta sem cobrança e cobrança ainda não ativada.
 
 </div>
